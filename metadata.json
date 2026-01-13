@@ -1,0 +1,10 @@
+
+{
+  "name": "ARKAN Team Connect",
+  "description": "The official team collaboration platform for ARKAN, featuring modern real-time messaging, task management, and secure team communication.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "notifications"
+  ]
+}
